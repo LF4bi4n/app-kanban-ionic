@@ -41,10 +41,10 @@ export class Tab2Page implements OnInit {
 
   public async showActionSheet(photo: UserPhoto, position: number) {
     const actionSheet = await this.actionSheetController.create({
-      header: 'Photos',
+      header: 'Foto',
       buttons: [
         {
-          text: 'Delete',
+          text: 'Eliminar',
           role: 'destructive',
           icon: 'trash',
           handler: () => {
@@ -52,7 +52,7 @@ export class Tab2Page implements OnInit {
           },
         },
         {
-          text: 'Cancel',
+          text: 'Cancelar',
           icon: 'close',
           role: 'cancel',
           handler: () => {

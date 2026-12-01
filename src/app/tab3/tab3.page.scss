@@ -1,0 +1,7 @@
+main { max-width: 42rem; margin: 1rem auto; display: grid; gap: 1rem; }
+section { border-radius: 12px; border: 1px solid var(--ion-color-light-shade); padding: 1.25rem; }
+h1, h2 { margin: 0 0 0.8rem; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { display: flex; justify-content: space-between; padding: 0.6rem 0; }
+li + li { border-top: 1px solid var(--ion-color-light-shade); }
+ion-progress-bar { height: 0.55rem; border-radius: 10px; }

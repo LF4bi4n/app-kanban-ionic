@@ -7,7 +7,13 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-    <string>Photo Gallery Cap Ng</string>
+    <string>TaskStream</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Toma fotos para adjuntarlas a tus tareas.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Selecciona fotos para adjuntarlas a tus tareas.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Permite guardar fotos del tablero en el dispositivo.</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>

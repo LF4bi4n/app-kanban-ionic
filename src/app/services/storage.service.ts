@@ -1,32 +1,18 @@
 import { Injectable } from '@angular/core';
 import { Preferences } from '@capacitor/preferences';
 
-@Injectable({
-    providedIn: 'root'
-})
+@Injectable({ providedIn: 'root' })
 export class StorageService {
+  async set<T>(key: string, value: T): Promise<void> {
+    await Preferences.set({ key, value: JSON.stringify(value) });
+  }
 
-    // Guardar cualquier dato por clave
-    async set(key: string, value: any): Promise<void> {
-        await Preferences.set({
-            key: key,
-            value: JSON.stringify(value)
-        });
-    }
+  async get<T>(key: string): Promise<T | null> {
+    const { value } = await Preferences.get({ key });
+    return value === null ? null : JSON.parse(value) as T;
+  }
 
-    // Leer dato por clave
-    async get(key: string): Promise<any> {
-        const { value } = await Preferences.get({ key: key });
-        return value ? JSON.parse(value) : null;
-    }
-
-    // Eliminar un registro específico
-    async remove(key: string): Promise<void> {
-        await Preferences.remove({ key: key });
-    }
-
-    // Limpiar todo el almacenamiento
-    async clear(): Promise<void> {
-        await Preferences.clear();
-    }
+  async remove(key: string): Promise<void> {
+    await Preferences.remove({ key });
+  }
 }
